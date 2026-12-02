@@ -3,7 +3,7 @@ k8s-diagrams
 
 A collection of diagrams explaining kubernetes, extracted from our 
 - [k8s trainings](https://cloudogu.com/en/trainings/?mtm_campaign=k8sdiagrams&mtm_kwd=trainings&mtm_source=github&mtm_medium=link)
-- [k8s AppOps Security eBook](https://my.cloudogu.com/kubernetes-appops-security-ebook) (German)
+- [k8s AppOps Security eBook](https://platform.cloudogu.com/de/ebooks/kubernetes-appops-security/) (German)
 - [blog articles](https://cloudogu.com/en/blog/tag/k8s-security/?mtm_campaign=k8sdiagrams&mtm_kwd=blog&mtm_source=github&mtm_medium=link) 
 - and talks ([k8s sec](https://github.com/cloudogu/k8s-appops-security-talks), [k8s intro](https://github.com/cloudogu/k8s-intro-talk))
 
